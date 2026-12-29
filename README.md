@@ -1,198 +1,97 @@
-<!-- ============================ HERO ============================ -->
-<div align="center">
-  <img src="assets/hero.svg" alt="Amrendra Vikram Singh — Full-Stack Developer" width="100%"/>
-</div>
+<!-- Artwork in assets/ is generated: edit scripts/build_assets.py, then run it. -->
 
-<!-- ============================ TYPING TAGLINE ============================ -->
-<div align="center">
-  <a href="https://github.com/AmrendraTheCoder">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Building+products+that+solve+real+problems;TypeScript+%7C+Next.js+%7C+Node+%7C+Python+%7C+Go;AI+systems%2C+RAG+pipelines+and+Web3+platforms;80%2B+repositories+and+counting" alt="Typing animation"/>
-  </a>
-</div>
-
-<br/>
-
-<!-- ============================ BADGES ============================ -->
-<div align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=AmrendraTheCoder&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS" alt="Profile views"/>
-  <a href="https://github.com/AmrendraTheCoder?tab=followers">
-    <img src="https://img.shields.io/github/followers/AmrendraTheCoder?style=for-the-badge&logo=github&color=A371F7&labelColor=0d1117" alt="Followers"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Uttar%20Pradesh%2C%20India-238636?style=for-the-badge&labelColor=0d1117" alt="Location"/>
-
-</div>
-
-<br/>
-
-<!-- ============================ ABOUT ============================ -->
-## About Me
-
-```typescript
-const amrendra = {
-  name: "Amrendra Vikram Singh",
-  handle: "@AmrendraTheCoder",
-  location: "Uttar Pradesh, India",
-  mindset: "Focusing on what I can create and trusting my own abilities.",
-
-  languages: ["TypeScript", "JavaScript", "Python", "Go", "Solidity"],
-  building: {
-    web: ["Next.js", "React", "Node.js", "Tailwind CSS"],
-    ai: ["RAG pipelines", "LLM applications", "AI agents"],
-    backend: ["PostgreSQL", "Supabase", "REST & realtime APIs"],
-    web3: ["Solidity smart contracts", "RWA platforms"],
-  },
-
-  currentFocus: "Platforms for students, campuses and small businesses",
-};
-```
-
-<br/>
-
-<!-- ============================ TECH STACK ============================ -->
-## Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,go,solidity,html,css&theme=dark" alt="Languages"/>
-
-**Frameworks & Libraries**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,redux,vite&theme=dark" alt="Frameworks"/>
-
-**Databases & Cloud**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase,redis,vercel,aws,docker&theme=dark" alt="Databases and Cloud"/>
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,linux&theme=dark" alt="Tools"/>
-
-</div>
-
-<br/>
-
-<!-- ============================ FEATURED PROJECTS ============================ -->
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">FinanceGhost</h3>
-      <p align="center">
-        <a href="https://github.com/AmrendraTheCoder/financeghost">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=AmrendraTheCoder&repo=financeghost&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="financeghost"/>
-        </a>
-      </p>
-      <p align="center">AI-powered financial advisor with invoice management, cashflow forecasting and tax optimization.</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">TengibleFi</h3>
-      <p align="center">
-        <a href="https://github.com/AmrendraTheCoder/TengibleFi">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=AmrendraTheCoder&repo=TengibleFi&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="TengibleFi"/>
-        </a>
-      </p>
-      <p align="center">Real-world asset tokenization platform built with Go and Solidity. <a href="https://rwa-main-delta.vercel.app">Live demo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Jodein</h3>
-      <p align="center">
-        <a href="https://github.com/AmrendraTheCoder/jodein">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=AmrendraTheCoder&repo=jodein&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="jodein"/>
-        </a>
-      </p>
-      <p align="center">Multi-tenant WhatsApp bot for Indian colleges with AI, RAG, attendance alerts and student onboarding.</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">MediBOX</h3>
-      <p align="center">
-        <a href="https://github.com/AmrendraTheCoder/justfortheETH">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=AmrendraTheCoder&repo=justfortheETH&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="MediBOX"/>
-        </a>
-      </p>
-      <p align="center">Blockchain-based medical platform for secure health records and prescriptions.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Event Management</h3>
-      <p align="center">
-        <a href="https://github.com/AmrendraTheCoder/eventManagement">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=AmrendraTheCoder&repo=eventManagement&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="eventManagement"/>
-        </a>
-      </p>
-      <p align="center">Full-stack event management platform in TypeScript. <a href="https://event-management-five-eta.vercel.app">Live demo</a></p>
-    </td>
-    <td width="50%">
-      <h3 align="center">LNMHacks Website</h3>
-      <p align="center">
-        <a href="https://github.com/AmrendraTheCoder/lnmhacks-demo-website">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=AmrendraTheCoder&repo=lnmhacks-demo-website&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="lnmhacks-demo-website"/>
-        </a>
-      </p>
-      <p align="center">Hackathon website built in TypeScript. <a href="https://lnmhacks-demo-website.vercel.app">Live demo</a></p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ============================ GITHUB ANALYTICS ============================ -->
-## GitHub Analytics
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=AmrendraTheCoder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AmrendraTheCoder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=AmrendraTheCoder&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AmrendraTheCoder&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=2f81f7&line=a371f7&point=e6edf3&area=true" alt="Contribution graph" width="100%"/>
-</div>
-
-<br/>
-
-<!-- ============================ CONTRIBUTION SNAKE ============================ -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmrendraTheCoder/AmrendraTheCoder/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmrendraTheCoder/AmrendraTheCoder/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/AmrendraTheCoder/AmrendraTheCoder/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Amrendra Vikram Singh. Building products that solve real problems. Full-stack developer, Uttar Pradesh, India.">
+  </picture>
+  <br><br>
+  <a href="#projects">Projects</a> &nbsp;&nbsp;&nbsp; <a href="#tech-specs">Tech specs</a> &nbsp;&nbsp;&nbsp; <a href="#activity">Activity</a> &nbsp;&nbsp;&nbsp; <a href="#contact">Contact</a>
+</div>
+
+<br>
+
+I build platforms for students, campuses and small businesses, from AI systems and RAG pipelines to full-stack web apps and Web3 products. I focus on what I can create, and I trust my own abilities to get there.
+
+## Projects
+
+<div align="center">
+  <a href="https://github.com/AmrendraTheCoder/financeghost"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/project-financeghost-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-financeghost-light.svg">
+      <img src="assets/project-financeghost-light.svg" width="400" alt="FinanceGhost: AI financial advisor with invoices, cashflow forecasting and tax optimization">
+    </picture></a>
+  <a href="https://github.com/AmrendraTheCoder/TengibleFi"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/project-tengiblefi-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-tengiblefi-light.svg">
+      <img src="assets/project-tengiblefi-light.svg" width="400" alt="TengibleFi: real-world asset tokenization, built with Go and Solidity">
+    </picture></a>
+  <a href="https://github.com/AmrendraTheCoder/jodein"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/project-jodein-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-jodein-light.svg">
+      <img src="assets/project-jodein-light.svg" width="400" alt="Jodein: WhatsApp bot for Indian colleges, with RAG and attendance alerts">
+    </picture></a>
+  <a href="https://github.com/AmrendraTheCoder/justfortheETH"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/project-medibox-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-medibox-light.svg">
+      <img src="assets/project-medibox-light.svg" width="400" alt="MediBOX: secure health records and prescriptions on the blockchain">
+    </picture></a>
+  <a href="https://github.com/AmrendraTheCoder/eventManagement"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/project-event-management-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-event-management-light.svg">
+      <img src="assets/project-event-management-light.svg" width="400" alt="Event Management: full-stack event platform in TypeScript">
+    </picture></a>
+  <a href="https://github.com/AmrendraTheCoder/lnmhacks-demo-website"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/project-lnmhacks-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-lnmhacks-light.svg">
+      <img src="assets/project-lnmhacks-light.svg" width="400" alt="LNMHacks: hackathon website built in TypeScript">
+    </picture></a>
+</div>
+
+<p align="center">
+  <b>Try them live</b><br>
+  <a href="https://financeghost.vercel.app">FinanceGhost</a> &nbsp;·&nbsp; <a href="https://rwa-main-delta.vercel.app">TengibleFi</a> &nbsp;·&nbsp; <a href="https://event-management-five-eta.vercel.app">Event Management</a> &nbsp;·&nbsp; <a href="https://lnmhacks-demo-website.vercel.app">LNMHacks</a>
+</p>
+
+## Tech specs
+
+<table>
+  <tr><td><b>Languages</b></td><td>TypeScript, JavaScript, Python, Go, Solidity</td></tr>
+  <tr><td><b>Web</b></td><td>Next.js, React, Node.js, Express, Tailwind CSS, Redux, Vite</td></tr>
+  <tr><td><b>AI</b></td><td>RAG pipelines, LLM applications, AI agents</td></tr>
+  <tr><td><b>Web3</b></td><td>Solidity smart contracts, RWA platforms</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL, MongoDB, Supabase, Firebase, Redis</td></tr>
+  <tr><td><b>Cloud and tools</b></td><td>Vercel, AWS, Docker, Linux, Git, Figma, Postman</td></tr>
+</table>
+
+## Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AmrendraTheCoder&amp;hide_border=true&amp;border_radius=24&amp;card_width=840&amp;background=1D1D1F&amp;stroke=424245&amp;ring=2997FF&amp;fire=FF9F0A&amp;currStreakNum=F5F5F7&amp;sideNums=F5F5F7&amp;currStreakLabel=2997FF&amp;sideLabels=F5F5F7&amp;dates=A1A1A6">
+    <img src="https://streak-stats.demolab.com?user=AmrendraTheCoder&amp;hide_border=true&amp;border_radius=24&amp;card_width=840&amp;background=F5F5F7&amp;stroke=D2D2D7&amp;ring=0066CC&amp;fire=FF9500&amp;currStreakNum=1D1D1F&amp;sideNums=1D1D1F&amp;currStreakLabel=0066CC&amp;sideLabels=1D1D1F&amp;dates=6E6E73" width="100%" alt="GitHub contribution streak">
+  </picture>
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmrendraTheCoder/AmrendraTheCoder/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/AmrendraTheCoder/AmrendraTheCoder/output/github-snake.svg" width="100%" alt="Animated snake moving through the GitHub contribution graph">
   </picture>
 </div>
 
-<br/>
-
-<!-- ============================ CONNECT ============================ -->
-## Connect
+## Contact
 
 <div align="center">
-
-  <a href="https://github.com/AmrendraTheCoder">
-    <img src="https://img.shields.io/badge/GitHub-AmrendraTheCoder-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"/>
-  </a>
-  <a href="mailto:dev.mockr@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/amrendravikramsingh">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/>
-  </a>
-
-</div>
-
-<br/>
-
-<!-- ============================ FOOTER ============================ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2f81f7,100:a371f7&height=3" alt="" width="100%"/>
+  <p>Have a problem worth solving? Let's talk.</p>
+  <a href="mailto:dev.mockr@gmail.com"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/button-email-light.svg">
+      <img src="assets/button-email-light.svg" width="150" alt="Email me">
+    </picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/amrendravikramsingh"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/button-linkedin-light.svg">
+      <img src="assets/button-linkedin-light.svg" width="150" alt="LinkedIn">
+    </picture></a>
 </div>

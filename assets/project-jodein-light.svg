@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" role="img" aria-label="Jodein. A WhatsApp bot for Indian colleges, with RAG and attendance alerts." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<defs><clipPath id="c"><rect width="420" height="280" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="420" height="280" fill="#f5f5f7"/><rect x="28" y="160" width="220" height="50" rx="25" fill="#ffffff"/><rect x="50" y="175" width="150" height="7" rx="3.5" fill="#d2d2d7"/><rect x="50" y="189" width="98" height="7" rx="3.5" fill="#d2d2d7"/><rect x="272" y="212" width="120" height="46" rx="23" fill="#30b0c7"/><circle cx="314" cy="235" r="5" fill="#fff"/><circle cx="332" cy="235" r="5" fill="#fff"/><circle cx="350" cy="235" r="5" fill="#fff"/></g>
+<text x="28" y="42" font-size="14" font-weight="600" fill="#0b7285">AI</text>
+<text x="28" y="75" font-size="28" font-weight="700" letter-spacing="-.6" fill="#1d1d1f">Jodein</text>
+<text x="28" y="104" font-size="15.5" fill="#6e6e73">A WhatsApp bot for Indian colleges, with RAG</text><text x="28" y="125" font-size="15.5" fill="#6e6e73">and attendance alerts.</text></svg>
