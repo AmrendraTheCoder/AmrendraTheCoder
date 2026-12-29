@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" role="img" aria-label="MediBOX. Secure health records and prescriptions on the blockchain." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<defs><clipPath id="c"><rect width="420" height="280" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="420" height="280" fill="#f5f5f7"/><path d="M28 212H138L156 184L182 250L212 158L236 226L250 212H392" fill="none" stroke="#ff2d55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="28" y="42" font-size="14" font-weight="600" fill="#c9184a">Web3</text>
+<text x="28" y="75" font-size="28" font-weight="700" letter-spacing="-.6" fill="#1d1d1f">MediBOX</text>
+<text x="28" y="104" font-size="15.5" fill="#6e6e73">Secure health records and prescriptions on the</text><text x="28" y="125" font-size="15.5" fill="#6e6e73">blockchain.</text></svg>
